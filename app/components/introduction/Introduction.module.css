@@ -87,7 +87,7 @@
 }
 
 .introText {
-  width: min(29.5rem, 100%);
+  width: min(30rem, 100%);
   margin-top: -1.5rem;
   color: var(--paper);
   font-size: 1.125rem;
@@ -286,7 +286,7 @@
   }
 
   .introText {
-    margin-top: 92px;
+    margin-top: 1.25rem;
   }
 
   .introCtas {
@@ -325,7 +325,7 @@
   }
 
   .introText {
-    margin-top: 32px;
+    margin-top: 27px;
     min-height: 145px;
   }
 
@@ -364,7 +364,7 @@
 
   .introText {
     width: 266px;
-    margin-top: 61px;
+    margin-top: 1.25rem;
     font-size: 17px;
   }
 
@@ -603,7 +603,7 @@
       473px
     );
     min-height: 0;
-    margin-top: 92px;
+    margin-top: 26px;
     font-size: 18px;
     line-height: 1.6;
   }
