@@ -20,7 +20,7 @@ export function SiteHeader() {
           />
         </a>
         <a className={styles.wishlistLink} href={wishlistUrl} target="_blank" rel="noreferrer">
-          Wishlist Now!
+          Play Now
         </a>
       </div>
     </header>

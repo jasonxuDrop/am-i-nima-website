@@ -43,8 +43,7 @@ export function GameIntroduction() {
           <p>{siteContent.intro.description}</p>
         </div>
         <div className={styles.introCtas}>
-          <SteamButton label="Play demo" href={siteContent.steam.demoUrl} variant="demo" />
-          <SteamButton label="Wishlist" href={siteContent.steam.wishlistUrl} variant="wishlist" />
+          <SteamButton label="Play Now" href={siteContent.steam.demoUrl} variant="demo" />
         </div>
       </div>
     </section>
