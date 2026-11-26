@@ -38,7 +38,7 @@ export function GameIntroduction() {
           height={301}
           className={styles.gameLogo}
         />
-        <p className={styles.releaseDate}>Coming Nov. 27, 2026</p>
+        <p className={styles.releaseDate}>Available Now!</p>
         <div className={styles.introText}>
           <p>{siteContent.intro.description}</p>
         </div>
