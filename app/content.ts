@@ -29,7 +29,7 @@ export const siteContent = {
       "Vancouver-based indie game studio founded in 2024 by Jeremy and Alvin Ho. Our focus is on creating games that combine unique and innovative gameplay with stories that reflect our personal experiences and cultural identity.",
   },
   contact: {
-    email: "ho.games.studio@gmail.com",
+    email: "ho.games.studios@gmail.com",
     pressKitUrl: pressKitLink,
   },
   socials: [
